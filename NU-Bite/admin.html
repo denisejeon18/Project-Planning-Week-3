@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>NU Bite | Admin</title>
+  <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+<div class="admin-app">
+  <aside class="sidebar">
+    <h2>🍽️ NU Bite</h2>
+    <p>Admin POS</p>
+
+    <button class="active" onclick="showAdminTab('pending', this)">📋 Pending Orders</button>
+    <button onclick="showAdminTab('completed', this)">✅ Completed Orders</button>
+    <button onclick="logout()">🚪 Logout</button>
+  </aside>
+
+  <main class="main-panel">
+    <section id="pendingTab">
+      <h1>Pending Orders</h1>
+      <div id="ordersContainer"></div>
+    </section>
+
+    <section id="completedTab" style="display:none;">
+      <h1>Completed Orders</h1>
+      <input type="date" id="dateFilter" onchange="loadOrders()">
+      <div id="completedContainer"></div>
+    </section>
+  </main>
+</div>
+
+<script src="admin.js"></script>
+</body>
+</html>

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NU Bite Login</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<main class="login-page">
+  <section class="login-card">
+    <div class="brand-center">
+      <div class="brand-logo">NU</div>
+      <h1>NU Bite</h1>
+    </div>
+
+    <h2>Smart Canteen Pre-Ordering System</h2>
+    <p>Login using your username and password.</p>
+
+    <input type="text" id="username" placeholder="Username">
+    <input type="password" id="password" placeholder="Password">
+
+    <button onclick="loginUser()">Login</button>
+
+    <button class="guest-btn" onclick="continueAsGuest()">
+      Continue as Guest
+    </button>
+
+    <div class="demo-box">
+      <p>Student: student / 1234</p>
+      <p>Admin: admin / 1234</p>
+    </div>
+  </section>
+</main>
+
+<script src="login.js"></script>
+</body>
+</html>

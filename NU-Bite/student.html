@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NU Bite | Student</title>
+  <link rel="stylesheet" href="student.css">
+</head>
+<body>
+
+<div class="student-app">
+  <aside class="sidebar">
+    <div class="brand">
+      <div class="logo">NU</div>
+      <div>
+        <h2>NU Bite</h2>
+        <p>Canteen System</p>
+      </div>
+    </div>
+
+    <nav>
+      <button class="nav-btn active" onclick="showTab('menuTab', this)">🍽️ Menu Dashboard</button>
+      <button class="nav-btn" onclick="showTab('trackTab', this)">📦 Track Order</button>
+      <button class="nav-btn" onclick="showTab('accountTab', this)">⚙️ Account Settings</button>
+    </nav>
+
+    <button class="logout-btn" onclick="location.href='login.html'">🚪 Logout</button>
+  </aside>
+
+  <main class="main-panel">
+    <section id="menuTab" class="tab active">
+      <div class="topbar">
+        <button class="hamburger">☰</button>
+        <input id="searchFood" placeholder="Search products here..." onkeyup="displayMenu()">
+        <span class="student-badge">Student</span>
+      </div>
+
+      <div class="categories">
+        <button class="category active" onclick="filterCategory('All')">▦ <b>All</b><span>9 items</span></button>
+        <button class="category" onclick="filterCategory('Breakfast')">🍳 <b>Breakfast</b><span>2 items</span></button>
+        <button class="category" onclick="filterCategory('Lunch')">🍛 <b>Lunch</b><span>3 items</span></button>
+        <button class="category" onclick="filterCategory('Snacks')">🍔 <b>Snacks</b><span>2 items</span></button>
+        <button class="category" onclick="filterCategory('Drinks')">🥤 <b>Drinks</b><span>2 items</span></button>
+      </div>
+
+      <div class="menu-grid" id="menuGrid"></div>
+    </section>
+
+    <section id="paymentTab" class="tab">
+      <div class="payment-card">
+        <h1>Payment Gateway</h1>
+        <p>Choose your payment method.</p>
+
+        <select id="paymentMethod">
+          <option>GCash Simulation</option>
+          <option>Card Payment</option>
+          <option>Cash on Pickup</option>
+        </select>
+
+        <button onclick="payNow()">Pay Now</button>
+      </div>
+    </section>
+
+    <section id="trackTab" class="tab">
+  <div class="track-card">
+    <div class="track-header">
+      <div>
+        <p>ORDER <span id="trackOrderId">#NU0000</span></p>
+        <small>Food Pre-Order Tracking</small>
+      </div>
+
+      <div>
+        <p>Pickup Time</p>
+        <strong id="trackPickup">Today</strong>
+      </div>
+    </div>
+
+    <div class="progress-line">
+      <div class="progress-fill"></div>
+
+      <div class="track-step active">
+        <span>✓</span>
+        <p>Order Placed</p>
+      </div>
+
+      <div class="track-step active">
+        <span>✓</span>
+        <p>Payment</p>
+      </div>
+
+      <div class="track-step active">
+        <span>✓</span>
+        <p>Preparing</p>
+      </div>
+
+      <div class="track-step">
+        <span>●</span>
+        <p>Ready to Pick Up</p>
+      </div>
+    </div>
+
+    <div class="track-summary">
+      <h2>Payment Successful!</h2>
+      <p id="orderInfo">Your order is now being prepared.</p>
+      <button onclick="showTab('menuTab', document.querySelector('.nav-btn'))">
+       New Order
+      </button>
+    </div>
+  </div>
+</section>
+
+    <section id="accountTab" class="tab">
+      <div class="payment-card">
+        <h1>Account Settings</h1>
+        <input placeholder="Student Name">
+        <input placeholder="Student Number">
+        <button>Save Changes</button>
+      </div>
+    </section>
+  </main>
+
+  <aside class="cart-panel">
+    <h2>Your Cart</h2>
+    <div id="cartItems">No items added.</div>
+
+    <div class="cart-bottom">
+      <h2 id="total">₱0</h2>
+      <button onclick="checkout()">Checkout</button>
+    </div>
+  </aside>
+</div>
+
+<script src="student.js"></script>
+</body>
+</html>

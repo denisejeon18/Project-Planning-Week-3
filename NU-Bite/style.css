@@ -1,0 +1,215 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #eaf2ff, #fff7d6);
+}
+
+.login-page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.login-card {
+  width: 520px;
+  background: white;
+  padding: 42px;
+  border-radius: 32px;
+  box-shadow: 0 25px 60px rgba(0,0,0,0.14);
+  text-align: center;
+}
+
+.brand-center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.brand-logo {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: #003DA5;
+  color: #FFD100;
+  display: grid;
+  place-items: center;
+  font-weight: 900;
+}
+
+.login-card h1,
+.login-card h2 {
+  color: #003DA5;
+}
+
+.login-card input,
+.login-card button {
+  width: 100%;
+  padding: 15px;
+  margin-top: 12px;
+  border-radius: 16px;
+  font-size: 15px;
+}
+
+.login-card input {
+  border: 2px solid #dbe6ff;
+}
+
+.login-card button {
+  border: none;
+  background: #003DA5;
+  color: white;
+  font-weight: 900;
+}
+
+.guest-btn {
+  background: #FFD100 !important;
+  color: #172554 !important;
+}
+
+.demo-box {
+  margin-top: 20px;
+  color: #666;
+}
+
+.student-app {
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: 240px 1fr 320px;
+  gap: 20px;
+  padding: 25px;
+}
+
+.sidebar,
+.main-panel,
+.cart-panel {
+  background: white;
+  border-radius: 28px;
+  padding: 25px;
+  box-shadow: 0 20px 45px rgba(0,0,0,0.08);
+}
+
+.sidebar button,
+.cart-panel button,
+.food-card button,
+#paymentTab button,
+#accountTab button {
+  width: 100%;
+  padding: 14px;
+  margin-top: 12px;
+  border: none;
+  border-radius: 15px;
+  background: #003DA5;
+  color: white;
+  font-weight: 900;
+}
+
+.main-panel h1 {
+  color: #003DA5;
+  margin-bottom: 18px;
+}
+
+#searchFood,
+#paymentTab select,
+#accountTab input {
+  width: 100%;
+  padding: 15px;
+  border-radius: 16px;
+  border: 2px solid #dbe6ff;
+  margin-bottom: 18px;
+}
+
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 18px;
+}
+
+.food-card {
+  background: #f8faff;
+  padding: 14px;
+  border-radius: 22px;
+}
+
+.food-card img {
+  width: 100%;
+  height: 140px;
+  object-fit: cover;
+  border-radius: 18px;
+}
+
+.food-card h3 {
+  margin: 10px 0;
+}
+
+.food-card b {
+  color: #003DA5;
+}
+
+.cart-panel h2 {
+  color: #003DA5;
+  margin-bottom: 15px;
+}
+
+.tab {
+  display: none;
+}
+
+.tab.active {
+  display: block;
+}
+
+.success-box {
+  background: #fff9d8;
+  padding: 30px;
+  border-radius: 25px;
+  text-align: center;
+}
+
+.empty-track {
+  max-width: 520px;
+  margin: 120px auto;
+  background: white;
+  padding: 45px;
+  border-radius: 32px;
+  text-align: center;
+  box-shadow: 0 25px 60px rgba(0,0,0,0.1);
+}
+
+.empty-track h1 {
+  color: #003DA5;
+  margin-bottom: 12px;
+}
+
+.empty-track p {
+  color: #666;
+  margin-bottom: 22px;
+}
+
+.empty-track button {
+  border: none;
+  background: #003DA5;
+  color: white;
+  padding: 15px 30px;
+  border-radius: 16px;
+  font-weight: 900;
+}
+
+.orders-list {
+  display: grid;
+  gap: 25px;
+}
+
+.track-summary ul {
+  list-style: none;
+  margin-top: 12px;
+  color: #444;
+}
